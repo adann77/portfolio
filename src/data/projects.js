@@ -16,7 +16,7 @@ export const projects = [
     liveDemo: "https://lenteraacademy.com",
     playStore: "https://play.google.com/store/apps/details?id=com.lenteraacademy.app",
     host: "lenteraacademy.com",
-    // full-page capture of the live site (13 Nov 2026); scrolls inside the frame
+    // full-page capture of the live site (2 Dec 2026, promo bars hidden); scrolls inside the frame
     screenshot: "/lentera-full.webp",
     accent: "from-lime-400 to-emerald-500",
     preview: false,
