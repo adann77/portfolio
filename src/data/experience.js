@@ -18,10 +18,12 @@ export const experiences = [
       "Membuat middleware hak akses (admin dan pengguna premium) untuk mengatur tingkat akses konten.",
       "Mengembangkan fitur impor soal dari dokumen Word (.docx) agar admin mengisi bank soal dengan cepat.",
       "Membangun logika check-in harian (streak), statistik soal yang dikerjakan, dan peringkat hasil tryout.",
+      "Membangun Tryout Nasional (jadwal event, timer di sisi server, papan peringkat) dan penjadwal notifikasi push Firebase Cloud Messaging untuk pengingat check-in dan tryout.",
+      "Ikut merilis aplikasi Android ke Google Play, termasuk pembayaran langganan lewat Google Play Billing.",
     ],
     // shown as tabs on the site: first 4 points are frontend, the rest backend
     split: 4,
-    tech: ["Flutter", "Dart", "Riverpod", "Next.js", "Node.js", "Express.js", "PostgreSQL", "Knex.js", "JWT", "Nodemailer"],
+    tech: ["Flutter", "Dart", "Riverpod", "Next.js", "Node.js", "Express.js", "PostgreSQL", "Knex.js", "JWT", "Nodemailer", "Firebase Cloud Messaging", "Google Play Billing"],
   },
 ];
 

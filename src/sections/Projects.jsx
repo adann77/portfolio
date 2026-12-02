@@ -133,9 +133,16 @@ function LiveProject({ project, index }) {
         <div className="flex flex-wrap gap-2 mt-6 text-cream">
           {project.tech.map((t) => <span key={t} className="chip">{t}</span>)}
         </div>
-        <a href={project.liveDemo} target="_blank" rel="noopener noreferrer" className="btn btn-amber mt-8">
-          Buka {project.host} <span aria-hidden="true">↗</span>
-        </a>
+        <div className="flex flex-wrap gap-3 mt-8">
+          <a href={project.liveDemo} target="_blank" rel="noopener noreferrer" className="btn btn-amber">
+            Buka {project.host} <span aria-hidden="true">↗</span>
+          </a>
+          {project.playStore && (
+            <a href={project.playStore} target="_blank" rel="noopener noreferrer" className="btn border-[1.5px] border-cream/40 text-cream hover:bg-cream hover:text-night">
+              Google Play <span aria-hidden="true">↗</span>
+            </a>
+          )}
+        </div>
       </div>
     </Reveal>
   );
