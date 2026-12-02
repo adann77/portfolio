@@ -1,4 +1,4 @@
-import { HiChartBar, HiDeviceMobile, HiGlobeAlt, HiServer, HiWifi } from "react-icons/hi";
+import { HiChartBar, HiCloud, HiCreditCard, HiDeviceMobile, HiGlobeAlt, HiServer, HiWifi } from "react-icons/hi";
 import SectionTitle from "../components/SectionTitle";
 import Reveal from "../components/Reveal";
 import { profile } from "../data/profile";
@@ -19,11 +19,13 @@ const facts = [
 ];
 
 const focus = [
-  [HiServer, "Backend & API", "Node.js · Express · PostgreSQL · JWT"],
-  [HiGlobeAlt, "Web", "Next.js · React · Laravel · CodeIgniter"],
-  [HiDeviceMobile, "Mobile", "Flutter · Kotlin · SQLite"],
-  [HiChartBar, "Machine learning", "Python · Scikit-learn · XGBoost"],
-  [HiWifi, "Jaringan", "MikroTik (MTCNA) · Cisco"],
+  [HiServer, "Backend & API", "Node.js · Express · PostgreSQL · Knex.js · JWT · REST API"],
+  [HiGlobeAlt, "Web", "Next.js · React · Tailwind · GSAP · Laravel · CodeIgniter"],
+  [HiDeviceMobile, "Mobile", "Flutter · Dart · Riverpod · Kotlin · SQLite"],
+  [HiCloud, "Deploy & server", "VPS Linux · Nginx · PM2 · cPanel · Vercel · Git"],
+  [HiCreditCard, "Integrasi", "Firebase (push) · Google Play Billing · QRIS iPaymu · SMTP"],
+  [HiChartBar, "Machine learning", "Python · Scikit-learn · XGBoost · Random Forest"],
+  [HiWifi, "Jaringan", "MikroTik (MTCNA) · Cisco · konfigurasi jaringan"],
 ];
 
 export default function About() {
@@ -37,7 +39,7 @@ export default function About() {
             <p className="text-lg sm:text-xl leading-relaxed">{profile.about}</p>
             <ul className="mt-10 grid grid-cols-2 sm:grid-cols-3 gap-3">
               {focus.map(([Icon, title, text], i) => (
-                <li key={title} className={`focus-card ${i === 0 ? "col-span-2 sm:col-span-1" : ""}`} tabIndex={0}>
+                <li key={title} className={`focus-card ${i === 0 ? "col-span-2 sm:col-span-1" : ""} ${i === focus.length - 1 ? "sm:col-span-3" : ""}`} tabIndex={0}>
                   <Icon className="focus-icon text-accent" size={22} aria-hidden="true" />
                   <h3 className="font-display font-bold text-[0.95rem] mt-3 leading-tight">{title}</h3>
                   <p className="text-xs text-graphite mt-1 leading-snug">{text}</p>

@@ -8,8 +8,9 @@ import {
   SiScikitlearn, SiMikrotik, SiCisco, SiGoogledocs,
 } from "react-icons/si";
 import { SiNodedotjs, SiExpress, SiPostgresql, SiJsonwebtokens, SiKnexdotjs, SiFlutter, SiDart, SiTypescript, SiJavascript, SiNextdotjs, SiGreensock } from "react-icons/si";
+import { SiFirebase, SiNginx, SiPm2, SiGit, SiGithub, SiVercel, SiGoogleplay, SiLinux, SiCloudflare } from "react-icons/si";
 import { TbBinaryTree } from "react-icons/tb";
-import { HiCog, HiServer, HiChartBar } from "react-icons/hi";
+import { HiCog, HiServer, HiChartBar, HiBell, HiCreditCard } from "react-icons/hi";
 
 export const skillCategories = [
   {
@@ -22,6 +23,8 @@ export const skillCategories = [
       { name: "JWT Auth", icon: SiJsonwebtokens },
       { name: "REST API", icon: HiServer },
       { name: "Nodemailer", icon: HiCog },
+      { name: "Firebase Cloud Messaging", icon: SiFirebase },
+      { name: "Scheduler notifikasi", icon: HiBell },
     ],
   },
   {
@@ -46,6 +49,39 @@ export const skillCategories = [
       { name: "Next.js", icon: SiNextdotjs },
       { name: "GSAP", icon: SiGreensock },
       { name: "Tailwind CSS", icon: SiTailwindcss },
+      { name: "Vite", icon: HiCog },
+    ],
+  },
+  {
+    title: "Mobile",
+    skills: [
+      { name: "Flutter", icon: SiFlutter },
+      { name: "Dart", icon: SiDart },
+      { name: "Riverpod", icon: HiCog },
+      { name: "go_router", icon: HiCog },
+      { name: "Kotlin", icon: SiKotlin },
+      { name: "Google Play Console", icon: SiGoogleplay },
+    ],
+  },
+  {
+    title: "Deploy & Tools",
+    skills: [
+      { name: "Linux VPS", icon: SiLinux },
+      { name: "Nginx", icon: SiNginx },
+      { name: "PM2", icon: SiPm2 },
+      { name: "cPanel Hosting", icon: HiServer },
+      { name: "Vercel", icon: SiVercel },
+      { name: "Cloudflare Turnstile", icon: SiCloudflare },
+      { name: "Git", icon: SiGit },
+      { name: "GitHub", icon: SiGithub },
+    ],
+  },
+  {
+    title: "Pembayaran",
+    skills: [
+      { name: "Google Play Billing", icon: SiGoogleplay },
+      { name: "QRIS iPaymu", icon: HiCreditCard },
+      { name: "Webhook pembayaran", icon: HiServer },
     ],
   },
   {
