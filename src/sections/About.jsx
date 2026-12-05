@@ -21,9 +21,9 @@ const facts = [
 const focus = [
   [HiServer, "Backend & API", "Node.js · Express · PostgreSQL · Knex.js · JWT · REST API"],
   [HiGlobeAlt, "Web", "Next.js · React · Tailwind · GSAP · Laravel · CodeIgniter"],
-  [HiDeviceMobile, "Mobile", "Flutter · Dart · Riverpod · Kotlin · SQLite"],
+  [HiDeviceMobile, "Mobile", "Flutter (Android & iOS) · Dart · Riverpod · Kotlin · SQLite"],
   [HiCloud, "Deploy & server", "VPS Linux · Nginx · PM2 · cPanel · Vercel · Git"],
-  [HiCreditCard, "Integrasi", "Firebase (push) · Google Play Billing · QRIS iPaymu · SMTP"],
+  [HiCreditCard, "Integrasi", "Firebase (push) · Google Play Billing · Apple IAP · Sign in with Apple · QRIS iPaymu · SMTP"],
   [HiChartBar, "Machine learning", "Python · Scikit-learn · XGBoost · Random Forest"],
   [HiWifi, "Jaringan", "MikroTik (MTCNA) · Cisco · konfigurasi jaringan"],
 ];

@@ -8,7 +8,7 @@ import {
   SiScikitlearn, SiMikrotik, SiCisco, SiGoogledocs,
 } from "react-icons/si";
 import { SiNodedotjs, SiExpress, SiPostgresql, SiJsonwebtokens, SiKnexdotjs, SiFlutter, SiDart, SiTypescript, SiJavascript, SiNextdotjs, SiGreensock } from "react-icons/si";
-import { SiFirebase, SiNginx, SiPm2, SiGit, SiGithub, SiVercel, SiGoogleplay, SiLinux, SiCloudflare } from "react-icons/si";
+import { SiFirebase, SiNginx, SiPm2, SiGit, SiGithub, SiVercel, SiGoogleplay, SiLinux, SiCloudflare, SiAppstore, SiApple, SiCodemagic } from "react-icons/si";
 import { TbBinaryTree } from "react-icons/tb";
 import { HiCog, HiServer, HiChartBar, HiBell, HiCreditCard } from "react-icons/hi";
 
@@ -61,6 +61,8 @@ export const skillCategories = [
       { name: "go_router", icon: HiCog },
       { name: "Kotlin", icon: SiKotlin },
       { name: "Google Play Console", icon: SiGoogleplay },
+      { name: "App Store Connect", icon: SiAppstore },
+      { name: "Codemagic (build iOS)", icon: SiCodemagic },
     ],
   },
   {
@@ -80,6 +82,7 @@ export const skillCategories = [
     title: "Pembayaran",
     skills: [
       { name: "Google Play Billing", icon: SiGoogleplay },
+      { name: "Apple In-App Purchase", icon: SiApple },
       { name: "QRIS iPaymu", icon: HiCreditCard },
       { name: "Webhook pembayaran", icon: HiServer },
     ],

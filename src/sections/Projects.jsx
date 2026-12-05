@@ -142,6 +142,11 @@ function LiveProject({ project, index }) {
               Google Play <span aria-hidden="true">↗</span>
             </a>
           )}
+          {project.appStore && (
+            <a href={project.appStore} target="_blank" rel="noopener noreferrer" className="btn border-[1.5px] border-cream/40 text-cream hover:bg-cream hover:text-night">
+              App Store <span aria-hidden="true">↗</span>
+            </a>
+          )}
         </div>
       </div>
     </Reveal>

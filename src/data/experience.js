@@ -6,7 +6,7 @@ export const experiences = [
     company: "PT Royal General Indonesia",
     position: "Full Stack Developer Intern",
     period: "7 Sep 2026 – 7 Jan 2027 · Pekanbaru, Riau",
-    description: "Mengembangkan Lentera (lenteraacademy.com), aplikasi belajar SKD CPNS, bersama tim: Flutter untuk aplikasi, Next.js untuk landing page, Node.js dan PostgreSQL untuk backend.",
+    description: "Mengembangkan Lentera (lenteraacademy.com), aplikasi belajar SKD CPNS, bersama tim: Flutter untuk aplikasi web, Android, dan iPhone, Next.js untuk landing page, Node.js dan PostgreSQL untuk backend.",
     highlights: [
       "Ikut membangun antarmuka aplikasi dengan Flutter, Riverpod, dan go_router: login dan registrasi, beranda, alur belajar (materi, latihan per tema, tryout), halaman progres, profil, dan peringkat.",
       "Membangun layar panel admin untuk mengelola materi, bank soal, pengguna, dan impor soal.",
@@ -19,11 +19,12 @@ export const experiences = [
       "Mengembangkan fitur impor soal dari dokumen Word (.docx) agar admin mengisi bank soal dengan cepat.",
       "Membangun logika check-in harian (streak), statistik soal yang dikerjakan, dan peringkat hasil tryout.",
       "Membangun Tryout Nasional (jadwal event, timer di sisi server, papan peringkat) dan penjadwal notifikasi push Firebase Cloud Messaging untuk pengingat check-in dan tryout.",
-      "Ikut merilis aplikasi Android ke Google Play, termasuk pembayaran langganan lewat Google Play Billing.",
+      "Ikut merilis aplikasi Android ke Google Play, termasuk pembayaran paket Premium lewat Google Play Billing.",
+      "Merilis aplikasi iPhone ke App Store: build iOS lewat Codemagic, Sign in with Apple, pembayaran Apple In-App Purchase, dan menangani review Apple hingga disetujui.",
     ],
     // shown as tabs on the site: first 4 points are frontend, the rest backend
     split: 4,
-    tech: ["Flutter", "Dart", "Riverpod", "Next.js", "Node.js", "Express.js", "PostgreSQL", "Knex.js", "JWT", "Nodemailer", "Firebase Cloud Messaging", "Google Play Billing"],
+    tech: ["Flutter", "Dart", "Riverpod", "Next.js", "Node.js", "Express.js", "PostgreSQL", "Knex.js", "JWT", "Nodemailer", "Firebase Cloud Messaging", "Google Play Billing", "Apple In-App Purchase", "Codemagic"],
   },
 ];
 
