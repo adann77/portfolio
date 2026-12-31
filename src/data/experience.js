@@ -12,18 +12,19 @@ export const experiences = [
       "Membangun layar panel admin untuk mengelola materi, bank soal, pengguna, dan impor soal.",
       "Menghubungkan layar dengan REST API lewat service layer dan state Riverpod untuk autentikasi, konten, sesi latihan, dan progres belajar.",
       "Ikut menyusun landing page lenteraacademy.com dengan Next.js, React, Tailwind, serta animasi GSAP dan Lenis.",
+      "Memasang tutor AI Tanya Luma agar terbuka di dalam aplikasi, tanpa pindah ke browser.",
       "Merancang skema database PostgreSQL dan migrasi dengan Knex.js untuk data pengguna, materi, bank soal, sesi latihan, progres belajar, dan pembayaran.",
       "Membangun REST API dengan Express.js untuk autentikasi, materi, latihan/kuis, progres belajar, dan panel admin.",
       "Mengimplementasikan keamanan akun: JWT, hashing password bcrypt, verifikasi email kode 6 digit via Nodemailer, serta alur ganti dan lupa password.",
       "Membuat middleware hak akses (admin dan pengguna premium) untuk mengatur tingkat akses konten.",
       "Mengembangkan fitur impor soal dari dokumen Word (.docx) agar admin mengisi bank soal dengan cepat.",
       "Membangun logika check-in harian (streak), statistik soal yang dikerjakan, dan peringkat hasil tryout.",
-      "Membangun Tryout Nasional (jadwal event, timer di sisi server, papan peringkat) dan penjadwal notifikasi push Firebase Cloud Messaging untuk pengingat check-in dan tryout.",
+      "Membangun Tryout Nasional (jadwal event, timer di sisi server, papan peringkat, statistik per tema) dan penjadwal notifikasi push Firebase Cloud Messaging untuk pengingat check-in dan tryout.",
       "Ikut merilis aplikasi Android ke Google Play, termasuk pembayaran paket Premium lewat Google Play Billing.",
       "Merilis aplikasi iPhone ke App Store: build iOS lewat Codemagic, Sign in with Apple, pembayaran Apple In-App Purchase, dan menangani review Apple hingga disetujui.",
     ],
-    // shown as tabs on the site: first 4 points are frontend, the rest backend
-    split: 4,
+    // shown as tabs on the site: first 5 points are frontend, the rest backend
+    split: 5,
     tech: ["Flutter", "Dart", "Riverpod", "Next.js", "Node.js", "Express.js", "PostgreSQL", "Knex.js", "JWT", "Nodemailer", "Firebase Cloud Messaging", "Google Play Billing", "Apple In-App Purchase", "Codemagic"],
   },
 ];
